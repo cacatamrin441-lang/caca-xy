@@ -1,25 +1,25 @@
 {
   "active": true,
-  "hostname": "rdpfree-2",
+  "hostname": "rdpfree-3",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Native Windows",
   "hardware": {
+    "cpu_threads": 4,
     "ram_gb": 16.0,
-    "disk_free_gb": 78.2,
-    "cpu_threads": 4
+    "disk_free_gb": 78.2
   },
   "rdp_port": 3389,
   "rdp_user": "caca_game",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-12-24T14:34:33Z",
-  "expires_at": "2026-12-24T20:16:33Z",
+  "started_at": "2026-12-24T20:23:38Z",
+  "expires_at": "2026-12-25T02:05:38Z",
   "duration_menit": 342,
-  "run_id": "51605639197",
+  "run_id": "51660833999",
   "run_attempt": "1",
-  "run_number": "2",
-  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/51605639197",
+  "run_number": "3",
+  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/51660833999",
   "mode": "bersih+win10",
   "runtimes": {
     "vc2022x64": "sudah ada",
@@ -33,10 +33,10 @@
     "net35": "sudah ada"
   },
   "persist": {
-    "restored": true,
-    "files": 11749,
+    "files": 14232,
+    "profile": "C:\\Users\\caca_game",
     "source": "xyrdp-state.7z.enc",
-    "profile": "C:\\Users\\caca_game"
+    "restored": true
   },
   "devtools": {
     "python": "gagal",
@@ -48,27 +48,27 @@
   "storage": {
     "status": "ok",
     "mode": "boost-ringan",
-    "before_gb": 78.24,
-    "after_gb": 115.62,
-    "gained_gb": 37.38,
+    "before_gb": 77.96,
+    "after_gb": 115.24,
+    "gained_gb": 37.28,
     "removed_targets": 32,
     "drives": [
       {
+        "used_gb": 140.21,
+        "free_gb": 115.24,
         "letter": "C",
-        "used_gb": 139.83,
-        "free_gb": 115.62,
         "size_gb": 255.45
       },
       {
-        "letter": "D",
         "used_gb": 3.0,
         "free_gb": 147.0,
+        "letter": "D",
         "size_gb": 150.0
       }
     ],
     "game_dir": "D:\\Games (disarankan untuk GTA)",
     "note": "Cleanup selesai. gained_gb adalah perubahan ruang aktual, bukan kapasitas yang dijanjikan. Target terkunci bisa tersisa.",
-    "updated_at": "2026-12-24T14:43:09.6280972Z"
+    "updated_at": "2026-12-24T20:31:33.2044921Z"
   },
   "win10": {
     "look": "ok",
@@ -79,18 +79,18 @@
     "note": "Tampilan Windows 10 (UI Windows Server 2022 = kernel/UI Windows 10 21H2)"
   },
   "media": {
-    "wallpaper": "xyverse_configured_for_user_logon",
-    "microphone": "rdp_capture_enabled",
     "audio_output": "rdp_playback_enabled",
-    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end."
+    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
+    "microphone": "rdp_capture_enabled",
+    "wallpaper": "xyverse_configured_for_user_logon"
   },
   "grafis": {
-    "adapters": "Microsoft Hyper-V Video",
-    "mesa": "26.3.2",
+    "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)",
     "vulkan": "lavapipe 1.3 (CPU)",
-    "mode": "software",
     "path": "C:\\XyRDP\\grafis\\mesa-x64",
-    "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)"
+    "mesa": "26.3.3",
+    "adapters": "Microsoft Hyper-V Video",
+    "mode": "software"
   },
   "extras": {
     "lightshot": "ok",
@@ -119,20 +119,20 @@
   },
   "akses": {
     "tailscale": {
-      "ip": "100.111.148.78",
       "status": "ok",
       "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
-      "hostname": "rdpfree",
-      "magicdns": "rdpfree-18.tail1645eb.ts.net."
+      "ip": "100.119.189.6",
+      "magicdns": "rdpfree-18.tail1645eb.ts.net.",
+      "hostname": "rdpfree"
     },
     "mode": "tailscale",
     "tunnel": {
-      "port": 3389,
-      "host": "100.111.148.78",
-      "selftest": "ok",
-      "address": "100.111.148.78:3389",
       "status": "ok",
-      "outside": "tailscale"
+      "address": "100.119.189.6:3389",
+      "selftest": "ok",
+      "port": 3389,
+      "outside": "tailscale",
+      "host": "100.119.189.6"
     }
   }
 }
