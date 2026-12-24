@@ -1,0 +1,132 @@
+{
+  "active": true,
+  "hostname": "rdpfree-1",
+  "os": "Microsoft Windows Server 2022 Datacenter",
+  "os_build": "10.0.20348",
+  "os_style": "Native Windows",
+  "hardware": {
+    "cpu_threads": 4,
+    "ram_gb": 16.0,
+    "disk_free_gb": 75.3
+  },
+  "rdp_port": 3389,
+  "rdp_user": "caca_game",
+  "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
+  "rdp_denyts": true,
+  "started_at": "2026-12-24T08:43:37Z",
+  "expires_at": "2026-12-24T14:25:37Z",
+  "duration_menit": 342,
+  "run_id": "51548008932",
+  "run_attempt": "1",
+  "run_number": "1",
+  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/51548008932",
+  "mode": "bersih+win10",
+  "runtimes": {
+    "vc2022x64": "sudah ada",
+    "vc2022x86": "sudah ada",
+    "vc2013x64": "sudah ada",
+    "vc2013x86": "sudah ada",
+    "vc2012x64": "gagal (winget absen)",
+    "vc2012x86": "gagal (winget absen)",
+    "vc2010x64": "gagal (winget absen)",
+    "vc2010x86": "gagal (winget absen)",
+    "net35": "sudah ada"
+  },
+  "devtools": {
+    "python": "gagal",
+    "pip_packages": "gagal",
+    "playwright_chromium": "gagal",
+    "php": "PHP 8.3.38 (cli) (built: Dec 15 2026 23:47:09) (ZTS Visual C++ 2019 x64)",
+    "terminal": "Git Bash"
+  },
+  "storage": {
+    "status": "ok",
+    "mode": "boost-ringan",
+    "before_gb": 75.15,
+    "after_gb": 106.88,
+    "gained_gb": 31.73,
+    "removed_targets": 32,
+    "drives": [
+      {
+        "letter": "C",
+        "size_gb": 255.45,
+        "free_gb": 106.88,
+        "used_gb": 148.57
+      },
+      {
+        "letter": "D",
+        "size_gb": 219.98,
+        "free_gb": 219.86,
+        "used_gb": 0.13
+      }
+    ],
+    "game_dir": "D:\\Games (disarankan untuk GTA)",
+    "note": "Cleanup selesai. gained_gb adalah perubahan ruang aktual, bukan kapasitas yang dijanjikan. Target terkunci bisa tersisa.",
+    "updated_at": "2026-12-24T08:53:00.5698563Z"
+  },
+  "win10": {
+    "look": "ok",
+    "badge": "ok",
+    "wallpaper": "ok",
+    "search": "ok",
+    "os": "Microsoft Windows Server 2022 Datacenter",
+    "note": "Tampilan Windows 10 (UI Windows Server 2022 = kernel/UI Windows 10 21H2)"
+  },
+  "media": {
+    "microphone": "rdp_capture_enabled",
+    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
+    "audio_output": "rdp_playback_enabled",
+    "wallpaper": "xyverse_configured_for_user_logon"
+  },
+  "grafis": {
+    "mesa": "26.3.2",
+    "mode": "software",
+    "vulkan": "lavapipe 1.3 (CPU)",
+    "adapters": "Microsoft Hyper-V Video",
+    "path": "C:\\XyRDP\\grafis\\mesa-x64",
+    "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)"
+  },
+  "extras": {
+    "lightshot": "ok",
+    "wallpaper": "ok",
+    "wallpaper_file": "wallpaper.jpg",
+    "vscode": "skip",
+    "notepadpp": "skip",
+    "admin": true
+  },
+  "xydesk": {
+    "host": "ok",
+    "denyts": "ok",
+    "multisession": "ok",
+    "avc444": "ok (WDDM off + AVC software + DWMFRAMEINTERVAL=15 + TCPNoDelay=1)",
+    "fontsmoothing": "ok (ClearType profil Default)",
+    "audio_out": "ok (policy fDisableAudio=0, WinStations=0)",
+    "audio_mic": "ok (policy fDisableAudioCapture=0, WinStations=0) - mic HP redirect aktif, Allow di HP",
+    "wallpaper_rdp": "ok (policy fNoRemoteDesktopWallpaper=0) - wallpaper RDP tampil, cek client Experience->Wallpaper ON",
+    "firewall": "tcp3389=True udp3389=True udp4433=True",
+    "services": "ok",
+    "rdp_ready": "127.0.0.1 (handshake OK)",
+    "rdp_probe": "awal=True multi=True audio=True grafis=True clear=True fw=True svc=True",
+    "quic_udp4433": "dibuka di VM (tidak lewat tunnel TCP)",
+    "akses": "(menyusul)",
+    "note": "Host siap dipakai klien XyDesk Remote mode Koneksi RDP (Host+Port tunnel). Kunci WinStations\\RDP-Tcp sengaja TIDAK ditulis supaya listener 3389 tidak mati di runner GitHub."
+  },
+  "akses": {
+    "tailscale": {
+      "status": "ok",
+      "hostname": "rdpfree",
+      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
+      "magicdns": "rdpfree-18.tail1645eb.ts.net.",
+      "ip": "100.64.219.98"
+    },
+    "tunnel": {
+      "host": "100.64.219.98",
+      "selftest": "ok",
+      "port": 3389,
+      "address": "100.64.219.98:3389",
+      "outside": "tailscale",
+      "status": "ok"
+    },
+    "mode": "tailscale"
+  }
+}
