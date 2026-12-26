@@ -1,6 +1,6 @@
 {
   "active": true,
-  "hostname": "rdpfree-9",
+  "hostname": "rdpfree-10",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Native Windows",
@@ -13,13 +13,13 @@
   "rdp_user": "caca_game",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-12-26T11:35:26Z",
-  "expires_at": "2026-12-26T17:17:26Z",
+  "started_at": "2026-12-26T17:22:46Z",
+  "expires_at": "2026-12-26T23:04:46Z",
   "duration_menit": 342,
-  "run_id": "51941854573",
+  "run_id": "51981860738",
   "run_attempt": "1",
-  "run_number": "9",
-  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/51941854573",
+  "run_number": "10",
+  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/51981860738",
   "mode": "bersih+win10",
   "runtimes": {
     "vc2022x64": "sudah ada",
@@ -34,9 +34,9 @@
   },
   "persist": {
     "restored": true,
+    "profile": "C:\\Users\\caca_game",
     "source": "xyrdp-state.7z.enc",
-    "files": 14318,
-    "profile": "C:\\Users\\caca_game"
+    "files": 14362
   },
   "devtools": {
     "python": "gagal",
@@ -48,27 +48,27 @@
   "storage": {
     "status": "ok",
     "mode": "boost-ringan",
-    "before_gb": 77.66,
-    "after_gb": 99.98,
-    "gained_gb": 22.32,
+    "before_gb": 77.36,
+    "after_gb": 115.0,
+    "gained_gb": 37.64,
     "removed_targets": 32,
     "drives": [
       {
-        "letter": "C",
+        "free_gb": 115.0,
         "size_gb": 255.45,
-        "used_gb": 155.47,
-        "free_gb": 99.98
+        "letter": "C",
+        "used_gb": 140.45
       },
       {
-        "letter": "D",
+        "free_gb": 147.0,
         "size_gb": 150.0,
-        "used_gb": 3.0,
-        "free_gb": 147.0
+        "letter": "D",
+        "used_gb": 3.0
       }
     ],
     "game_dir": "D:\\Games (disarankan untuk GTA)",
     "note": "Cleanup selesai. gained_gb adalah perubahan ruang aktual, bukan kapasitas yang dijanjikan. Target terkunci bisa tersisa.",
-    "updated_at": "2026-12-26T11:41:27.6727461Z"
+    "updated_at": "2026-12-26T17:31:33.6984541Z"
   },
   "win10": {
     "look": "ok",
@@ -79,18 +79,18 @@
     "note": "Tampilan Windows 10 (UI Windows Server 2022 = kernel/UI Windows 10 21H2)"
   },
   "media": {
-    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
-    "wallpaper": "xyverse_configured_for_user_logon",
     "audio_output": "rdp_playback_enabled",
-    "microphone": "rdp_capture_enabled"
+    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
+    "microphone": "rdp_capture_enabled",
+    "wallpaper": "xyverse_configured_for_user_logon"
   },
   "grafis": {
-    "mesa": "26.3.3",
     "adapters": "Microsoft Hyper-V Video",
-    "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)",
-    "mode": "software",
+    "mesa": "26.3.3",
     "path": "C:\\XyRDP\\grafis\\mesa-x64",
-    "vulkan": "lavapipe 1.3 (CPU)"
+    "vulkan": "lavapipe 1.3 (CPU)",
+    "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)",
+    "mode": "software"
   },
   "extras": {
     "lightshot": "ok",
@@ -118,21 +118,21 @@
     "note": "Host siap dipakai klien XyDesk Remote mode Koneksi RDP (Host+Port tunnel). Kunci WinStations\\RDP-Tcp sengaja TIDAK ditulis supaya listener 3389 tidak mati di runner GitHub."
   },
   "akses": {
+    "mode": "tailscale",
+    "tunnel": {
+      "selftest": "ok",
+      "host": "100.123.224.110",
+      "port": 3389,
+      "outside": "tailscale",
+      "status": "ok",
+      "address": "100.123.224.110:3389"
+    },
     "tailscale": {
       "magicdns": "rdpfree-18.tail1645eb.ts.net.",
-      "hostname": "rdpfree",
-      "ip": "100.69.37.9",
-      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
-      "status": "ok"
-    },
-    "tunnel": {
-      "outside": "tailscale",
-      "host": "100.69.37.9",
-      "port": 3389,
+      "ip": "100.123.224.110",
       "status": "ok",
-      "selftest": "ok",
-      "address": "100.69.37.9:3389"
-    },
-    "mode": "tailscale"
+      "hostname": "rdpfree",
+      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL."
+    }
   }
 }
