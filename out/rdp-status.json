@@ -1,25 +1,25 @@
 {
   "active": true,
-  "hostname": "rdpfree-10",
+  "hostname": "rdpfree-11",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Native Windows",
   "hardware": {
+    "cpu_threads": 4,
     "ram_gb": 16.0,
-    "disk_free_gb": 78.2,
-    "cpu_threads": 4
+    "disk_free_gb": 75.3
   },
   "rdp_port": 3389,
   "rdp_user": "caca_game",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-12-26T17:22:46Z",
-  "expires_at": "2026-12-26T23:04:46Z",
+  "started_at": "2026-12-26T23:12:23Z",
+  "expires_at": "2026-12-27T04:54:23Z",
   "duration_menit": 342,
-  "run_id": "51981860738",
+  "run_id": "52023046171",
   "run_attempt": "1",
-  "run_number": "10",
-  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/51981860738",
+  "run_number": "11",
+  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/52023046171",
   "mode": "bersih+win10",
   "runtimes": {
     "vc2022x64": "sudah ada",
@@ -34,9 +34,9 @@
   },
   "persist": {
     "restored": true,
+    "files": 14381,
     "profile": "C:\\Users\\caca_game",
-    "source": "xyrdp-state.7z.enc",
-    "files": 14362
+    "source": "xyrdp-state.7z.enc"
   },
   "devtools": {
     "python": "gagal",
@@ -48,27 +48,27 @@
   "storage": {
     "status": "ok",
     "mode": "boost-ringan",
-    "before_gb": 77.36,
-    "after_gb": 115.0,
+    "before_gb": 74.51,
+    "after_gb": 112.15,
     "gained_gb": 37.64,
     "removed_targets": 32,
     "drives": [
       {
-        "free_gb": 115.0,
-        "size_gb": 255.45,
         "letter": "C",
-        "used_gb": 140.45
+        "size_gb": 255.45,
+        "free_gb": 112.15,
+        "used_gb": 143.3
       },
       {
-        "free_gb": 147.0,
-        "size_gb": 150.0,
         "letter": "D",
-        "used_gb": 3.0
+        "size_gb": 219.98,
+        "free_gb": 219.86,
+        "used_gb": 0.13
       }
     ],
     "game_dir": "D:\\Games (disarankan untuk GTA)",
     "note": "Cleanup selesai. gained_gb adalah perubahan ruang aktual, bukan kapasitas yang dijanjikan. Target terkunci bisa tersisa.",
-    "updated_at": "2026-12-26T17:31:33.6984541Z"
+    "updated_at": "2026-12-26T23:21:24.5691647Z"
   },
   "win10": {
     "look": "ok",
@@ -79,18 +79,18 @@
     "note": "Tampilan Windows 10 (UI Windows Server 2022 = kernel/UI Windows 10 21H2)"
   },
   "media": {
-    "audio_output": "rdp_playback_enabled",
+    "wallpaper": "xyverse_configured_for_user_logon",
     "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
     "microphone": "rdp_capture_enabled",
-    "wallpaper": "xyverse_configured_for_user_logon"
+    "audio_output": "rdp_playback_enabled"
   },
   "grafis": {
-    "adapters": "Microsoft Hyper-V Video",
-    "mesa": "26.3.3",
     "path": "C:\\XyRDP\\grafis\\mesa-x64",
     "vulkan": "lavapipe 1.3 (CPU)",
+    "mode": "software",
+    "adapters": "Microsoft Hyper-V Video",
     "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)",
-    "mode": "software"
+    "mesa": "26.3.3"
   },
   "extras": {
     "lightshot": "ok",
@@ -119,20 +119,20 @@
   },
   "akses": {
     "mode": "tailscale",
-    "tunnel": {
-      "selftest": "ok",
-      "host": "100.123.224.110",
-      "port": 3389,
-      "outside": "tailscale",
-      "status": "ok",
-      "address": "100.123.224.110:3389"
-    },
     "tailscale": {
-      "magicdns": "rdpfree-18.tail1645eb.ts.net.",
-      "ip": "100.123.224.110",
       "status": "ok",
       "hostname": "rdpfree",
-      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL."
+      "magicdns": "rdpfree-18.tail1645eb.ts.net.",
+      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
+      "ip": "100.87.6.87"
+    },
+    "tunnel": {
+      "port": 3389,
+      "status": "ok",
+      "selftest": "ok",
+      "address": "100.87.6.87:3389",
+      "host": "100.87.6.87",
+      "outside": "tailscale"
     }
   }
 }
