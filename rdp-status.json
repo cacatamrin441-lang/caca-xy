@@ -1,6 +1,6 @@
 {
   "active": true,
-  "hostname": "rdpfree-12",
+  "hostname": "rdpfree-13",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Native Windows",
@@ -13,13 +13,13 @@
   "rdp_user": "caca_game",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-12-27T05:02:40Z",
-  "expires_at": "2026-12-27T10:44:40Z",
+  "started_at": "2026-12-27T10:52:32Z",
+  "expires_at": "2026-12-27T16:34:32Z",
   "duration_menit": 342,
-  "run_id": "52060135247",
+  "run_id": "52097564048",
   "run_attempt": "1",
-  "run_number": "12",
-  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/52060135247",
+  "run_number": "13",
+  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/52097564048",
   "mode": "bersih+win10",
   "runtimes": {
     "vc2022x64": "sudah ada",
@@ -33,10 +33,10 @@
     "net35": "sudah ada"
   },
   "persist": {
-    "source": "xyrdp-state.7z.enc",
     "restored": true,
+    "profile": "C:\\Users\\caca_game",
     "files": 14381,
-    "profile": "C:\\Users\\caca_game"
+    "source": "xyrdp-state.7z.enc"
   },
   "devtools": {
     "python": "gagal",
@@ -48,27 +48,27 @@
   "storage": {
     "status": "ok",
     "mode": "boost-ringan",
-    "before_gb": 77.38,
-    "after_gb": 114.67,
-    "gained_gb": 37.29,
+    "before_gb": 77.39,
+    "after_gb": 115.04,
+    "gained_gb": 37.65,
     "removed_targets": 32,
     "drives": [
       {
-        "used_gb": 140.78,
         "size_gb": 255.45,
-        "free_gb": 114.67,
+        "used_gb": 140.4,
+        "free_gb": 115.04,
         "letter": "C"
       },
       {
-        "used_gb": 3.0,
         "size_gb": 150.0,
+        "used_gb": 3.0,
         "free_gb": 147.0,
         "letter": "D"
       }
     ],
     "game_dir": "D:\\Games (disarankan untuk GTA)",
     "note": "Cleanup selesai. gained_gb adalah perubahan ruang aktual, bukan kapasitas yang dijanjikan. Target terkunci bisa tersisa.",
-    "updated_at": "2026-12-27T05:11:49.3768592Z"
+    "updated_at": "2026-12-27T11:00:49.0157681Z"
   },
   "win10": {
     "look": "ok",
@@ -79,18 +79,18 @@
     "note": "Tampilan Windows 10 (UI Windows Server 2022 = kernel/UI Windows 10 21H2)"
   },
   "media": {
-    "wallpaper": "xyverse_configured_for_user_logon",
     "microphone": "rdp_capture_enabled",
+    "wallpaper": "xyverse_configured_for_user_logon",
     "audio_output": "rdp_playback_enabled",
     "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end."
   },
   "grafis": {
-    "mode": "software",
-    "path": "C:\\XyRDP\\grafis\\mesa-x64",
-    "adapters": "Microsoft Hyper-V Video",
-    "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)",
     "mesa": "26.3.3",
-    "vulkan": "lavapipe 1.3 (CPU)"
+    "adapters": "Microsoft Hyper-V Video",
+    "mode": "software",
+    "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)",
+    "vulkan": "lavapipe 1.3 (CPU)",
+    "path": "C:\\XyRDP\\grafis\\mesa-x64"
   },
   "extras": {
     "lightshot": "ok",
@@ -120,19 +120,19 @@
   "akses": {
     "tailscale": {
       "hostname": "rdpfree",
-      "ip": "100.86.63.70",
       "magicdns": "rdpfree-18.tail1645eb.ts.net.",
+      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
       "status": "ok",
-      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL."
+      "ip": "100.88.160.98"
     },
+    "mode": "tailscale",
     "tunnel": {
       "status": "ok",
-      "host": "100.86.63.70",
+      "host": "100.88.160.98",
       "selftest": "ok",
-      "address": "100.86.63.70:3389",
-      "outside": "tailscale",
-      "port": 3389
-    },
-    "mode": "tailscale"
+      "address": "100.88.160.98:3389",
+      "port": 3389,
+      "outside": "tailscale"
+    }
   }
 }
