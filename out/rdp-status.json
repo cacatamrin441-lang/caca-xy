@@ -1,25 +1,25 @@
 {
   "active": true,
-  "hostname": "rdpfree-15",
+  "hostname": "rdpfree-16",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Native Windows",
   "hardware": {
-    "disk_free_gb": 78.2,
-    "ram_gb": 16.0,
-    "cpu_threads": 4
+    "disk_free_gb": 75.3,
+    "cpu_threads": 4,
+    "ram_gb": 16.0
   },
   "rdp_port": 3389,
   "rdp_user": "caca_game",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-12-27T22:33:29Z",
-  "expires_at": "2026-12-28T04:15:29Z",
+  "started_at": "2026-12-28T04:23:37Z",
+  "expires_at": "2026-12-28T10:05:37Z",
   "duration_menit": 342,
-  "run_id": "52181743245",
+  "run_id": "52223698555",
   "run_attempt": "1",
-  "run_number": "15",
-  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/52181743245",
+  "run_number": "16",
+  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/52223698555",
   "mode": "bersih+win10",
   "runtimes": {
     "vc2022x64": "sudah ada",
@@ -33,10 +33,10 @@
     "net35": "sudah ada"
   },
   "persist": {
+    "restored": true,
     "files": 14380,
-    "source": "xyrdp-state.7z.enc",
     "profile": "C:\\Users\\caca_game",
-    "restored": true
+    "source": "xyrdp-state.7z.enc"
   },
   "devtools": {
     "python": "gagal",
@@ -48,27 +48,27 @@
   "storage": {
     "status": "ok",
     "mode": "boost-ringan",
-    "before_gb": 77.55,
-    "after_gb": 114.63,
-    "gained_gb": 37.08,
+    "before_gb": 74.51,
+    "after_gb": 112.07,
+    "gained_gb": 37.56,
     "removed_targets": 32,
     "drives": [
       {
-        "free_gb": 114.63,
-        "letter": "C",
+        "free_gb": 112.07,
         "size_gb": 255.45,
-        "used_gb": 140.81
+        "used_gb": 143.38,
+        "letter": "C"
       },
       {
-        "free_gb": 147.0,
-        "letter": "D",
-        "size_gb": 150.0,
-        "used_gb": 3.0
+        "free_gb": 219.86,
+        "size_gb": 219.98,
+        "used_gb": 0.13,
+        "letter": "D"
       }
     ],
     "game_dir": "D:\\Games (disarankan untuk GTA)",
     "note": "Cleanup selesai. gained_gb adalah perubahan ruang aktual, bukan kapasitas yang dijanjikan. Target terkunci bisa tersisa.",
-    "updated_at": "2026-12-27T22:42:04.6405006Z"
+    "updated_at": "2026-12-28T04:31:12.9573225Z"
   },
   "win10": {
     "look": "ok",
@@ -79,17 +79,17 @@
     "note": "Tampilan Windows 10 (UI Windows Server 2022 = kernel/UI Windows 10 21H2)"
   },
   "media": {
-    "wallpaper": "xyverse_configured_for_user_logon",
-    "microphone": "rdp_capture_enabled",
+    "audio_output": "rdp_playback_enabled",
     "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
-    "audio_output": "rdp_playback_enabled"
+    "microphone": "rdp_capture_enabled",
+    "wallpaper": "xyverse_configured_for_user_logon"
   },
   "grafis": {
-    "mesa": "26.3.3",
     "mode": "software",
     "adapters": "Microsoft Hyper-V Video",
-    "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)",
     "vulkan": "lavapipe 1.3 (CPU)",
+    "mesa": "26.3.3",
+    "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)",
     "path": "C:\\XyRDP\\grafis\\mesa-x64"
   },
   "extras": {
@@ -118,21 +118,21 @@
     "note": "Host siap dipakai klien XyDesk Remote mode Koneksi RDP (Host+Port tunnel). Kunci WinStations\\RDP-Tcp sengaja TIDAK ditulis supaya listener 3389 tidak mati di runner GitHub."
   },
   "akses": {
-    "mode": "tailscale",
     "tailscale": {
-      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
-      "hostname": "rdpfree",
       "magicdns": "rdpfree-18.tail1645eb.ts.net.",
-      "ip": "100.106.251.25",
-      "status": "ok"
+      "status": "ok",
+      "hostname": "rdpfree",
+      "ip": "100.110.93.110",
+      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL."
     },
     "tunnel": {
-      "host": "100.106.251.25",
+      "host": "100.110.93.110",
       "port": 3389,
-      "address": "100.106.251.25:3389",
-      "outside": "tailscale",
+      "address": "100.110.93.110:3389",
       "status": "ok",
+      "outside": "tailscale",
       "selftest": "ok"
-    }
+    },
+    "mode": "tailscale"
   }
 }
