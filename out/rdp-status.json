@@ -1,6 +1,6 @@
 {
   "active": true,
-  "hostname": "rdpfree-20",
+  "hostname": "rdpfree-21",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Native Windows",
@@ -13,13 +13,13 @@
   "rdp_user": "caca_game",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-12-29T03:43:43Z",
-  "expires_at": "2026-12-29T09:25:43Z",
+  "started_at": "2026-12-29T09:31:44Z",
+  "expires_at": "2026-12-29T15:13:44Z",
   "duration_menit": 342,
-  "run_id": "52443081160",
+  "run_id": "52491685845",
   "run_attempt": "1",
-  "run_number": "20",
-  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/52443081160",
+  "run_number": "21",
+  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/52491685845",
   "mode": "bersih+win10",
   "runtimes": {
     "vc2022x64": "sudah ada",
@@ -33,10 +33,10 @@
     "net35": "sudah ada"
   },
   "persist": {
-    "restored": true,
-    "files": 14380,
     "profile": "C:\\Users\\caca_game",
-    "source": "xyrdp-state.7z.enc"
+    "source": "xyrdp-state.7z.enc",
+    "files": 14380,
+    "restored": true
   },
   "devtools": {
     "python": "gagal",
@@ -48,27 +48,27 @@
   "storage": {
     "status": "ok",
     "mode": "boost-ringan",
-    "before_gb": 77.37,
-    "after_gb": 99.66,
-    "gained_gb": 22.29,
+    "before_gb": 77.61,
+    "after_gb": 99.73,
+    "gained_gb": 22.12,
     "removed_targets": 32,
     "drives": [
       {
-        "letter": "C",
-        "used_gb": 155.79,
+        "used_gb": 155.72,
+        "free_gb": 99.73,
         "size_gb": 255.45,
-        "free_gb": 99.66
+        "letter": "C"
       },
       {
-        "letter": "D",
         "used_gb": 3.0,
+        "free_gb": 147.0,
         "size_gb": 150.0,
-        "free_gb": 147.0
+        "letter": "D"
       }
     ],
     "game_dir": "D:\\Games (disarankan untuk GTA)",
     "note": "Cleanup selesai. gained_gb adalah perubahan ruang aktual, bukan kapasitas yang dijanjikan. Target terkunci bisa tersisa.",
-    "updated_at": "2026-12-29T03:50:03.6156674Z"
+    "updated_at": "2026-12-29T09:37:51.3911762Z"
   },
   "win10": {
     "look": "ok",
@@ -79,18 +79,18 @@
     "note": "Tampilan Windows 10 (UI Windows Server 2022 = kernel/UI Windows 10 21H2)"
   },
   "media": {
-    "microphone": "rdp_capture_enabled",
+    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
     "wallpaper": "xyverse_configured_for_user_logon",
     "audio_output": "rdp_playback_enabled",
-    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end."
+    "microphone": "rdp_capture_enabled"
   },
   "grafis": {
     "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)",
-    "path": "C:\\XyRDP\\grafis\\mesa-x64",
-    "mesa": "26.3.3",
-    "mode": "software",
     "adapters": "Microsoft Hyper-V Video",
-    "vulkan": "lavapipe 1.3 (CPU)"
+    "mesa": "26.3.3",
+    "vulkan": "lavapipe 1.3 (CPU)",
+    "mode": "software",
+    "path": "C:\\XyRDP\\grafis\\mesa-x64"
   },
   "extras": {
     "lightshot": "ok",
@@ -119,20 +119,20 @@
   },
   "akses": {
     "tunnel": {
-      "host": "100.76.35.18",
+      "status": "ok",
+      "address": "100.82.162.3:3389",
       "outside": "tailscale",
-      "selftest": "ok",
       "port": 3389,
-      "address": "100.76.35.18:3389",
-      "status": "ok"
+      "host": "100.82.162.3",
+      "selftest": "ok"
     },
+    "mode": "tailscale",
     "tailscale": {
       "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
+      "ip": "100.82.162.3",
+      "magicdns": "rdpfree-18.tail1645eb.ts.net.",
       "status": "ok",
-      "hostname": "rdpfree",
-      "ip": "100.76.35.18",
-      "magicdns": "rdpfree-18.tail1645eb.ts.net."
-    },
-    "mode": "tailscale"
+      "hostname": "rdpfree"
+    }
   }
 }
