@@ -1,25 +1,25 @@
 {
   "active": true,
-  "hostname": "rdpfree-23",
+  "hostname": "rdpfree-24",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Native Windows",
   "hardware": {
+    "disk_free_gb": 78.4,
     "cpu_threads": 4,
-    "ram_gb": 16.0,
-    "disk_free_gb": 78.2
+    "ram_gb": 16.0
   },
   "rdp_port": 3389,
   "rdp_user": "caca_game",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-12-29T21:08:29Z",
-  "expires_at": "2026-12-30T02:50:29Z",
+  "started_at": "2026-12-30T02:56:41Z",
+  "expires_at": "2026-12-30T08:38:41Z",
   "duration_menit": 342,
-  "run_id": "52614016441",
+  "run_id": "52666752098",
   "run_attempt": "1",
-  "run_number": "23",
-  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/52614016441",
+  "run_number": "24",
+  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/52666752098",
   "mode": "bersih+win10",
   "runtimes": {
     "vc2022x64": "sudah ada",
@@ -33,10 +33,10 @@
     "net35": "sudah ada"
   },
   "persist": {
-    "files": 14380,
-    "source": "xyrdp-state.7z.enc",
+    "restored": true,
     "profile": "C:\\Users\\caca_game",
-    "restored": true
+    "source": "xyrdp-state.7z.enc",
+    "files": 14380
   },
   "devtools": {
     "python": "gagal",
@@ -48,27 +48,27 @@
   "storage": {
     "status": "ok",
     "mode": "boost-ringan",
-    "before_gb": 77.4,
-    "after_gb": 99.7,
-    "gained_gb": 22.3,
+    "before_gb": 77.61,
+    "after_gb": 114.63,
+    "gained_gb": 37.02,
     "removed_targets": 32,
     "drives": [
       {
-        "free_gb": 99.7,
-        "used_gb": 155.75,
         "letter": "C",
-        "size_gb": 255.45
+        "size_gb": 255.45,
+        "free_gb": 114.63,
+        "used_gb": 140.82
       },
       {
-        "free_gb": 147.0,
-        "used_gb": 3.0,
         "letter": "D",
-        "size_gb": 150.0
+        "size_gb": 150.0,
+        "free_gb": 147.0,
+        "used_gb": 3.0
       }
     ],
     "game_dir": "D:\\Games (disarankan untuk GTA)",
     "note": "Cleanup selesai. gained_gb adalah perubahan ruang aktual, bukan kapasitas yang dijanjikan. Target terkunci bisa tersisa.",
-    "updated_at": "2026-12-29T21:15:26.9743068Z"
+    "updated_at": "2026-12-30T03:05:49.5477625Z"
   },
   "win10": {
     "look": "ok",
@@ -79,17 +79,17 @@
     "note": "Tampilan Windows 10 (UI Windows Server 2022 = kernel/UI Windows 10 21H2)"
   },
   "media": {
-    "wallpaper": "xyverse_configured_for_user_logon",
-    "audio_output": "rdp_playback_enabled",
     "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
+    "audio_output": "rdp_playback_enabled",
+    "wallpaper": "xyverse_configured_for_user_logon",
     "microphone": "rdp_capture_enabled"
   },
   "grafis": {
-    "vulkan": "lavapipe 1.3 (CPU)",
-    "path": "C:\\XyRDP\\grafis\\mesa-x64",
     "mesa": "26.3.3",
-    "adapters": "Microsoft Hyper-V Video",
     "mode": "software",
+    "path": "C:\\XyRDP\\grafis\\mesa-x64",
+    "vulkan": "lavapipe 1.3 (CPU)",
+    "adapters": "Microsoft Hyper-V Video",
     "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)"
   },
   "extras": {
@@ -119,20 +119,20 @@
   },
   "akses": {
     "tunnel": {
-      "host": "100.89.13.80",
       "status": "ok",
-      "address": "100.89.13.80:3389",
+      "address": "100.72.189.69:3389",
       "outside": "tailscale",
       "port": 3389,
-      "selftest": "ok"
+      "selftest": "ok",
+      "host": "100.72.189.69"
     },
+    "mode": "tailscale",
     "tailscale": {
       "hostname": "rdpfree",
-      "magicdns": "rdpfree-18.tail1645eb.ts.net.",
-      "status": "ok",
       "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
-      "ip": "100.89.13.80"
-    },
-    "mode": "tailscale"
+      "status": "ok",
+      "ip": "100.72.189.69",
+      "magicdns": "rdpfree-18.tail1645eb.ts.net."
+    }
   }
 }
