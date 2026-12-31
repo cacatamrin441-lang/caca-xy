@@ -1,25 +1,25 @@
 {
   "active": true,
-  "hostname": "rdpfree-30",
+  "hostname": "rdpfree-31",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Native Windows",
   "hardware": {
-    "cpu_threads": 4,
-    "disk_free_gb": 78.2,
-    "ram_gb": 16.0
+    "ram_gb": 16.0,
+    "disk_free_gb": 78.4,
+    "cpu_threads": 4
   },
   "rdp_port": 3389,
   "rdp_user": "caca_game",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2026-12-31T13:57:00Z",
-  "expires_at": "2026-12-31T19:39:00Z",
+  "started_at": "2026-12-31T19:49:16Z",
+  "expires_at": "2027-01-01T01:31:16Z",
   "duration_menit": 342,
-  "run_id": "52977081701",
+  "run_id": "53028078657",
   "run_attempt": "1",
-  "run_number": "30",
-  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/52977081701",
+  "run_number": "31",
+  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/53028078657",
   "mode": "bersih+win10",
   "runtimes": {
     "vc2022x64": "sudah ada",
@@ -33,10 +33,10 @@
     "net35": "sudah ada"
   },
   "persist": {
-    "source": "xyrdp-state.7z.enc",
+    "files": 17636,
     "profile": "C:\\Users\\caca_game",
     "restored": true,
-    "files": 14381
+    "source": "xyrdp-state.7z.enc"
   },
   "devtools": {
     "python": "gagal",
@@ -48,27 +48,27 @@
   "storage": {
     "status": "ok",
     "mode": "boost-ringan",
-    "before_gb": 77.44,
-    "after_gb": 114.64,
-    "gained_gb": 37.2,
+    "before_gb": 77.66,
+    "after_gb": 114.68,
+    "gained_gb": 37.02,
     "removed_targets": 32,
     "drives": [
       {
-        "used_gb": 140.81,
         "size_gb": 255.45,
-        "free_gb": 114.64,
-        "letter": "C"
+        "used_gb": 140.77,
+        "letter": "C",
+        "free_gb": 114.68
       },
       {
-        "used_gb": 3.0,
         "size_gb": 150.0,
-        "free_gb": 147.0,
-        "letter": "D"
+        "used_gb": 3.0,
+        "letter": "D",
+        "free_gb": 147.0
       }
     ],
     "game_dir": "D:\\Games (disarankan untuk GTA)",
     "note": "Cleanup selesai. gained_gb adalah perubahan ruang aktual, bukan kapasitas yang dijanjikan. Target terkunci bisa tersisa.",
-    "updated_at": "2026-12-31T14:07:16.6222319Z"
+    "updated_at": "2026-12-31T19:59:23.5855214Z"
   },
   "win10": {
     "look": "ok",
@@ -79,18 +79,18 @@
     "note": "Tampilan Windows 10 (UI Windows Server 2022 = kernel/UI Windows 10 21H2)"
   },
   "media": {
-    "audio_output": "rdp_playback_enabled",
-    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
+    "wallpaper": "xyverse_configured_for_user_logon",
     "microphone": "rdp_capture_enabled",
-    "wallpaper": "xyverse_configured_for_user_logon"
+    "audio_output": "rdp_playback_enabled",
+    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end."
   },
   "grafis": {
-    "mesa": "26.3.3",
-    "vulkan": "lavapipe 1.3 (CPU)",
-    "path": "C:\\XyRDP\\grafis\\mesa-x64",
-    "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)",
     "adapters": "Microsoft Hyper-V Video",
-    "mode": "software"
+    "path": "C:\\XyRDP\\grafis\\mesa-x64",
+    "mode": "software",
+    "vulkan": "lavapipe 1.3 (CPU)",
+    "mesa": "26.3.3",
+    "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)"
   },
   "extras": {
     "lightshot": "ok",
@@ -119,20 +119,20 @@
   },
   "akses": {
     "tailscale": {
-      "ip": "100.110.76.41",
-      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
-      "magicdns": "rdpfree-18.tail1645eb.ts.net.",
+      "ip": "100.125.37.18",
       "hostname": "rdpfree",
-      "status": "ok"
+      "status": "ok",
+      "magicdns": "rdpfree-18.tail1645eb.ts.net.",
+      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL."
     },
+    "mode": "tailscale",
     "tunnel": {
+      "outside": "tailscale",
+      "address": "100.125.37.18:3389",
+      "status": "ok",
       "port": 3389,
       "selftest": "ok",
-      "address": "100.110.76.41:3389",
-      "status": "ok",
-      "outside": "tailscale",
-      "host": "100.110.76.41"
-    },
-    "mode": "tailscale"
+      "host": "100.125.37.18"
+    }
   }
 }
