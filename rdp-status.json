@@ -1,25 +1,25 @@
 {
   "active": true,
-  "hostname": "rdpfree-36",
+  "hostname": "rdpfree-37",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
   "os_style": "Native Windows",
   "hardware": {
     "cpu_threads": 4,
-    "disk_free_gb": 75.3,
-    "ram_gb": 16.0
+    "ram_gb": 16.0,
+    "disk_free_gb": 75.3
   },
   "rdp_port": 3389,
   "rdp_user": "caca_game",
   "rdp_listen": ":::3389 (svchost) | 0.0.0.0:3389 (svchost) + handshake ok via 127.0.0.1",
   "rdp_denyts": true,
-  "started_at": "2027-01-02T00:58:25Z",
-  "expires_at": "2027-01-02T06:40:25Z",
+  "started_at": "2027-01-02T06:48:25Z",
+  "expires_at": "2027-01-02T12:30:25Z",
   "duration_menit": 342,
-  "run_id": "53226199631",
+  "run_id": "53262177070",
   "run_attempt": "1",
-  "run_number": "36",
-  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/53226199631",
+  "run_number": "37",
+  "run_url": "https://github.com/cacatamrin441-lang/caca-xy/actions/runs/53262177070",
   "mode": "bersih+win10",
   "runtimes": {
     "vc2022x64": "sudah ada",
@@ -33,10 +33,10 @@
     "net35": "sudah ada"
   },
   "persist": {
-    "restored": true,
-    "source": "xyrdp-state.7z.enc",
     "files": 17640,
-    "profile": "C:\\Users\\caca_game"
+    "restored": true,
+    "profile": "C:\\Users\\caca_game",
+    "source": "xyrdp-state.7z.enc"
   },
   "devtools": {
     "python": "gagal",
@@ -49,26 +49,26 @@
     "status": "ok",
     "mode": "boost-ringan",
     "before_gb": 74.56,
-    "after_gb": 111.82,
-    "gained_gb": 37.26,
+    "after_gb": 112.2,
+    "gained_gb": 37.64,
     "removed_targets": 32,
     "drives": [
       {
-        "size_gb": 255.45,
-        "used_gb": 143.62,
         "letter": "C",
-        "free_gb": 111.82
+        "size_gb": 255.45,
+        "used_gb": 143.25,
+        "free_gb": 112.2
       },
       {
+        "letter": "D",
         "size_gb": 219.98,
         "used_gb": 0.13,
-        "letter": "D",
         "free_gb": 219.86
       }
     ],
     "game_dir": "D:\\Games (disarankan untuk GTA)",
     "note": "Cleanup selesai. gained_gb adalah perubahan ruang aktual, bukan kapasitas yang dijanjikan. Target terkunci bisa tersisa.",
-    "updated_at": "2027-01-02T01:07:28.3844554Z"
+    "updated_at": "2027-01-02T06:56:19.7180707Z"
   },
   "win10": {
     "look": "ok",
@@ -79,18 +79,18 @@
     "note": "Tampilan Windows 10 (UI Windows Server 2022 = kernel/UI Windows 10 21H2)"
   },
   "media": {
-    "wallpaper": "xyverse_configured_for_user_logon",
-    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end.",
     "microphone": "rdp_capture_enabled",
-    "audio_output": "rdp_playback_enabled"
+    "wallpaper": "xyverse_configured_for_user_logon",
+    "audio_output": "rdp_playback_enabled",
+    "verification": "Login ulang, aktifkan mic di XyDesk dan izinkan Android. Uji Windows Settings > Sound > Input; kebijakan aktif bukan bukti capture end-to-end."
   },
   "grafis": {
-    "path": "C:\\XyRDP\\grafis\\mesa-x64",
     "opengl": "4.6 (Mesa llvmpipe system-wide x64/x86 + OpenGL ES 3.2)",
-    "mode": "software",
-    "vulkan": "lavapipe 1.3 (CPU)",
     "mesa": "26.3.3",
-    "adapters": "Microsoft Hyper-V Video"
+    "path": "C:\\XyRDP\\grafis\\mesa-x64",
+    "adapters": "Microsoft Hyper-V Video",
+    "vulkan": "lavapipe 1.3 (CPU)",
+    "mode": "software"
   },
   "extras": {
     "lightshot": "ok",
@@ -118,21 +118,21 @@
     "note": "Host siap dipakai klien XyDesk Remote mode Koneksi RDP (Host+Port tunnel). Kunci WinStations\\RDP-Tcp sengaja TIDAK ditulis supaya listener 3389 tidak mati di runner GitHub."
   },
   "akses": {
-    "tailscale": {
-      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
-      "magicdns": "rdpfree-18.tail1645eb.ts.net.",
-      "ip": "100.125.30.87",
-      "hostname": "rdpfree",
-      "status": "ok"
-    },
     "tunnel": {
-      "selftest": "ok",
-      "address": "100.125.30.87:3389",
-      "host": "100.125.30.87",
-      "outside": "tailscale",
       "status": "ok",
+      "host": "100.119.148.125",
+      "address": "100.119.148.125:3389",
+      "outside": "tailscale",
+      "selftest": "ok",
       "port": 3389
     },
-    "mode": "tailscale"
+    "mode": "tailscale",
+    "tailscale": {
+      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
+      "hostname": "rdpfree",
+      "status": "ok",
+      "magicdns": "rdpfree-18.tail1645eb.ts.net.",
+      "ip": "100.119.148.125"
+    }
   }
 }
